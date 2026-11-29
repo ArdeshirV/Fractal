@@ -35,5 +35,3 @@ Self-contained installers are shipped for Linux, Windows and Android.
 
 ### 🔢 Version
 - Bumped minor version: **1.0 → 1.1**
-EOF
-echo "written"; ls -la /home/asohishn/Documents/Projects/C++/Fractals/FractalQt/RELEASE_NOTES.md
