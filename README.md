@@ -7,7 +7,7 @@
 ![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows%20%7C%20Android-blue)
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-orange)
 ![Qt 6](https://img.shields.io/badge/Qt-6.5%2B-green)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
+![License](https://img.shields.io/badge/license-GPLv3-blue)
 
 ---
 
@@ -88,6 +88,6 @@ Knobs: `NATIVE=0/1`, `LTO=0/1`, `ARCH=x86_64|i686`, `QT_PREFIX=...`, `QT_WIN_PRE
 
 ## 📄 License
 
-MIT — see [LICENSE](LICENSE).
+GPLv3 — see [LICENSE](LICENSE).
 EOF
 echo "README written"; wc -l README.md
