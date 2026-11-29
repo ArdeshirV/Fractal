@@ -89,5 +89,3 @@ Knobs: `NATIVE=0/1`, `LTO=0/1`, `ARCH=x86_64|i686`, `QT_PREFIX=...`, `QT_WIN_PRE
 ## 📄 License
 
 GPLv3 — see [LICENSE](LICENSE).
-EOF
-echo "README written"; wc -l README.md
