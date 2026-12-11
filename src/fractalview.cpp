@@ -9,8 +9,9 @@
 #include <thread>
 
 namespace {
-// Cap the work per frame so deep zooms on 4K/HiDPI surfaces stay interactive.
-constexpr double kMaxPixels = 8.0e6;
+// Allow full native resolution on 4K/HiDPI panels; only downscale for
+// extreme multi-megapixel surfaces (e.g. 8K) to bound render time.
+constexpr double kMaxPixels = 40.0e6;
 } // namespace
 
 FractalView::FractalView(QQuickItem* parent)
@@ -19,7 +20,6 @@ FractalView::FractalView(QQuickItem* parent)
     setFillColor(Qt::black);
     setAntialiasing(false);
     setOpaquePainting(true);
-    setPerformanceHint(QQuickPaintedItem::FastFBOResizing);
 }
 
 void FractalView::paint(QPainter* painter)

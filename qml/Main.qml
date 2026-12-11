@@ -4,7 +4,7 @@ import Fractals
 
 ApplicationWindow {
     visible: true
-    visibility: Window.FullScreen
+    visibility: Window.Maximized
     title: "Fractal Explorer"
     color: "black"
 
@@ -14,7 +14,7 @@ ApplicationWindow {
     }
     Shortcut {
         sequence: "F11"
-        onActivated: visibility = (visibility === Window.FullScreen) ? Window.Windowed : Window.FullScreen
+        onActivated: visibility = (visibility === Window.FullScreen) ? Window.Maximized : Window.FullScreen
     }
     FractalView {
         id: fv
