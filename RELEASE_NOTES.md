@@ -27,6 +27,7 @@ Self-contained installers are shipped for Linux, Windows and Android.
 - 🐧 Linux: `.deb` + `.tar.gz` (self-contained, bundled Qt libs)
 - 🪟 Windows: NSIS `.exe` installer + `.zip`
 - 🤖 Android: `.apk`
+- 📟 Termux (arm64): `.tar.gz` standalone CLI (static C++ runtime)
 - 🗂️ Per-platform subdirectories under `dist/`
 
 ### 📖 Documentation

@@ -72,8 +72,18 @@ Knobs: `NATIVE=0/1`, `LTO=0/1`, `ARCH=x86_64|i686`, `QT_PREFIX=...`, `QT_WIN_PRE
 | 🐧 Linux | `dist/fractals-linux-amd64.deb`, `dist/fractals-linux-amd64.tar.gz` |
 | 🪟 Windows | `dist/fractals-windows-amd64-installer.exe`, `dist/fractals-windows-amd64.zip` |
 | 🤖 Android | `dist/fractals-android-arm64.apk` |
+| 📟 Termux (arm64) | `dist/fractals-termux-arm64.tar.gz` |
 
 ---
+
+## 📟 Termux (Android terminal)
+
+```bash
+pkg install -y tar
+tar xzf fractals-termux-arm64.tar.gz
+./fractals-cli mandelbrot --palette 2
+```
+Static C++ runtime — needs only `libc`/`libm`/`libdl` from Termux.
 
 ## 🧠 Engine Notes
 
