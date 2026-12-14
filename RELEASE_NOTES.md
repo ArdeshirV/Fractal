@@ -34,5 +34,10 @@ Self-contained installers are shipped for Linux, Windows and Android.
 - 🎨 Modern README with badges, tables and emoji
 - 📝 This release notes file
 
+### 🩹 Fixes
+- 🪟 Windows crash on startup: cross-built binaries no longer use host-only `-march=native` (AVX2/FMA); they now target baseline x86-64 for wide compatibility
+- 🖼️ Windows GUI now deploys QML imports (no more blank/instant-exit window)
+- 🪟 GUI starts maximized and renders at full device resolution
+
 ### 🔢 Version
 - Bumped minor version: **1.0 → 1.1**
